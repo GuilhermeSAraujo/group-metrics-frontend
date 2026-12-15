@@ -1,4 +1,4 @@
-const DEFAULT_BASE = 'https://far-guy-supporting-communist.trycloudflare.com'
+const DEFAULT_BASE = 'https://metrics.kiana.casa'
 
 /**
  * @param {string} [baseUrl] - API origin (no trailing slash). Override with VITE_API_BASE_URL.
